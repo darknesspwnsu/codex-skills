@@ -1,0 +1,6 @@
+interface:
+  display_name: "Subagent Orchestrator"
+  short_description: "Decide when and how to delegate to subagents"
+  default_prompt: "Use $subagent-orchestrator to decide whether to spawn subagents and how to split work."
+policy:
+  allow_implicit_invocation: true

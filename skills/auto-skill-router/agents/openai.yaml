@@ -1,0 +1,6 @@
+interface:
+  display_name: "Auto Skill Router"
+  short_description: "Route tasks to installed skills automatically"
+  default_prompt: "Use $auto-skill-router to select and invoke the best installed skill for this task."
+policy:
+  allow_implicit_invocation: true
